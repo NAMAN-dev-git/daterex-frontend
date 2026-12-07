@@ -56,8 +56,8 @@ export function ReportPage() {
           <Breadcrumb
             items={[{ label: 'Dashboard', href: ROUTES.dashboard }, { label: 'Executive Report' }]}
           />
-          <div className="mt-3 flex items-center gap-3">
-            <h1 className="text-page-title font-semibold tracking-tight text-ink">
+          <div className="mt-3 flex flex-wrap items-center gap-3">
+            <h1 className="min-w-0 text-page-title font-semibold tracking-tight text-ink">
               Q4 Executive Overview
             </h1>
             <Badge tone="success" dot>
@@ -68,7 +68,7 @@ export function ReportPage() {
             AI-generated boardroom brief · Compiled from 4 datasets · 12 charts · Refreshed 4
             minutes ago
           </p>
-          <div className="mt-3 flex items-center gap-3 text-caption text-ink-muted">
+          <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-caption text-ink-muted">
             <div className="inline-flex items-center gap-2">
               <Avatar size="xs" name="Naman Sharma" />
               Naman Sharma
@@ -275,8 +275,8 @@ export function ReportPage() {
                   <Sparkles className="h-4 w-4" />
                 </div>
                 <div className="flex-1">
-                  <div className="flex items-center gap-2">
-                    <span className="text-card-title font-semibold text-ink">{r.title}</span>
+                  <div className="flex min-w-0 flex-wrap items-center gap-2">
+                    <span className="min-w-0 text-card-title font-semibold text-ink">{r.title}</span>
                     <Badge tone="outline">{r.category}</Badge>
                   </div>
                   <p className="mt-1 text-small text-ink-muted">{r.detail}</p>

@@ -108,7 +108,7 @@ export function ForecastPage() {
               Confidence band shaded · dashed line is projected · today marked at reference.
             </CardDescription>
           </div>
-          <div className="flex items-center gap-4 text-caption">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-caption">
             <span className="inline-flex items-center gap-1.5">
               <span className="h-2 w-2 rounded-full bg-ink" /> Actual
             </span>

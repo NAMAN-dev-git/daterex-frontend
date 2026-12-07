@@ -65,8 +65,7 @@ export function DashboardOverviewPage() {
             {greeting}, {firstName}.
           </h1>
           <p className="mt-2 max-w-xl text-body text-ink-muted">
-            Here&rsquo;s a live pulse on your workspace. Ask Daterex anything about your business
-            below.
+            A live pulse on your workspace. Ask Daterex about your business below.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
@@ -86,7 +85,7 @@ export function DashboardOverviewPage() {
       {/* AI Ask bar */}
       <Card className="p-1 shadow-elevated">
         <div className="flex flex-col gap-3 rounded-2xl bg-white p-4 sm:flex-row sm:items-center">
-          <div className="flex items-center gap-3 flex-1">
+          <div className="flex min-w-0 flex-1 items-center gap-3">
             <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-ink text-white">
               <Sparkles className="h-4 w-4" />
             </div>
@@ -280,7 +279,7 @@ export function DashboardOverviewPage() {
                 <Badge tone={severityTone[a.severity]} dot>
                   {a.severity}
                 </Badge>
-                <div className="flex-1">
+                <div className="min-w-0 flex-1">
                   <div className="text-small font-semibold text-ink">{a.title}</div>
                   <div className="mt-0.5 text-caption text-ink-muted">{a.detail}</div>
                 </div>
@@ -322,7 +321,7 @@ export function DashboardOverviewPage() {
                     <span>{r.author}</span>
                   </div>
                 </div>
-                <div className="flex items-center gap-3">
+                <div className="flex shrink-0 items-center gap-3">
                   <Badge tone={statusTone[r.status]}>{r.status}</Badge>
                   <span className="hidden text-caption text-ink-muted sm:inline">{r.updated}</span>
                   <ChevronRight className="h-4 w-4 text-ink-muted" />

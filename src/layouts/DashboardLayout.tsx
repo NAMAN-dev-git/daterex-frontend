@@ -8,7 +8,7 @@ export function DashboardLayout() {
       <DashboardNavbar />
       <div className="flex flex-1">
         <Sidebar />
-        <main className="flex-1 px-4 py-8 sm:px-6 lg:px-10">
+        <main className="min-w-0 flex-1 px-4 py-6 sm:px-6 sm:py-8 lg:px-10">
           <Outlet />
         </main>
       </div>

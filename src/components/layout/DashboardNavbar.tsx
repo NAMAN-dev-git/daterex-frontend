@@ -41,9 +41,9 @@ export function DashboardNavbar() {
           </div>
         </div>
 
-        <div className="ml-auto flex flex-1 items-center justify-end gap-2">
+        <div className="ml-auto flex min-w-0 flex-1 items-center justify-end gap-2">
           <div className="hidden md:flex">
-            <label className="relative w-72">
+            <label className="relative w-72 max-w-[32vw]">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" />
               <input
                 type="search"
@@ -52,7 +52,7 @@ export function DashboardNavbar() {
                 data-testid="global-search"
               />
               <span className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 rounded border border-border bg-white px-1.5 py-0.5 font-mono text-caption text-ink-muted">
-                ⌘K
+                Ctrl K
               </span>
             </label>
           </div>
@@ -75,7 +75,7 @@ export function DashboardNavbar() {
               data-testid="user-menu-btn"
             >
               <Avatar size="sm" name={user?.fullName ?? 'Guest'} />
-              <span className="hidden text-small font-medium text-ink md:inline">
+              <span className="hidden max-w-32 truncate text-small font-medium text-ink md:inline">
                 {user?.fullName ?? 'Guest'}
               </span>
               <ChevronDown className="h-4 w-4 text-ink-muted" />

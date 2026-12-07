@@ -95,9 +95,9 @@ function SidebarInner({ onNavigate }: { onNavigate?: () => void }) {
             <Sparkles className="h-3 w-3 text-accent" />
             Professional
           </div>
-          <p className="text-small font-medium text-ink">Unlock forecast studio</p>
+          <p className="text-small font-medium text-ink">Unlock Forecast Studio</p>
           <p className="mb-3 mt-1 text-caption text-ink-muted">
-            Advanced predictions, unlimited datasets and priority support.
+            Advanced predictions, unlimited datasets, and priority support.
           </p>
           <Button size="sm" fullWidth data-testid="upgrade-plan-btn">
             Upgrade plan
